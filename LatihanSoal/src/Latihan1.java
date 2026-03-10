@@ -32,5 +32,6 @@ public class Latihan1 {
             default:
                 System.out.println("Operator tidak valid!");
         }
+        input.close();
     }
 }

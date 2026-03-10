@@ -25,5 +25,6 @@ public class Latihan2 {
         } else {
             System.out.println("Akun diblokir.");
         }
+        input.close();
     }
 }
